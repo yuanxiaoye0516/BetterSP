@@ -1,0 +1,67 @@
+{
+  "SP_CheckClaimPrice": {
+    "recognition": "OCR",
+    "expected": "消耗.*获取(2倍)?奖励",
+    "roi": [300, 240, 640, 250],
+    "action": "DoNothing"
+  },
+  "SP_SwitchToTrainingTab": {
+    "recognition": "OCR",
+    "expected": "历练",
+    "roi": [180, 20, 920, 120],
+    "action": "Click",
+    "post_delay": 900,
+    "next": [
+      "SP_SelectPrepDungeon"
+    ]
+  },
+  "SP_SelectPrepDungeon": {
+    "recognition": "OCR",
+    "expected": "实战锻炼|动机分析|资金筹集",
+    "roi": [220, 120, 980, 540],
+    "action": "Click",
+    "post_delay": 1000,
+    "next": [
+      "SP_ConfirmEnterDungeon"
+    ]
+  },
+  "SP_ConfirmEnterDungeon": {
+    "recognition": "OCR",
+    "expected": "前往|挑战|开启历练",
+    "roi": [680, 420, 560, 280],
+    "action": "Click",
+    "post_delay": 1500
+  },
+  "SP_SimplifiedCombatTick": {
+    "recognition": "DirectHit",
+    "action": "DoNothing"
+  },
+  "SP_ClaimTrainingReward": {
+    "recognition": "OCR",
+    "expected": "领取奖励",
+    "roi": [420, 260, 620, 380],
+    "action": "Key",
+    "key": 70,
+    "post_delay": 1000
+  },
+  "SP_FastTravelDungeon": {
+    "recognition": "OCR",
+    "expected": [
+      "快速移动",
+      "前往"
+    ],
+    "roi": [680, 420, 560, 280],
+    "action": "Click",
+    "post_delay": 1500
+  },
+  "SP_ClaimDungeonReward": {
+    "recognition": "OCR",
+    "expected": [
+      "领取奖励",
+      "再来一次"
+    ],
+    "roi": [300, 240, 860, 440],
+    "action": "Click",
+    "post_delay": 1000
+  }
+}

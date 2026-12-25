@@ -1,0 +1,54 @@
+{
+  "SP_OpenRoamF2": {
+    "recognition": "DirectHit",
+    "action": "Key",
+    "key": 113,
+    "post_delay": 1200,
+    "next": [
+      "SP_ClaimRoamTasks",
+      "SP_ClaimRoamTiers"
+    ]
+  },
+  "SP_ClaimRoamTasks": {
+    "recognition": "OCR",
+    "expected": "^领取$",
+    "roi": [680, 120, 560, 540],
+    "action": "Click",
+    "post_delay": 700,
+    "next": [
+      "SP_Popup_ConfirmClose",
+      "SP_ClaimRoamTasks",
+      "SP_ClaimRoamTiers"
+    ]
+  },
+  "SP_ClaimRoamTiers": {
+    "recognition": "OCR",
+    "expected": "可领取|20|40|60|80|100",
+    "roi": [60, 140, 560, 520],
+    "action": "DoNothing"
+  },
+  "SP_ClaimEstateIncome": {
+    "recognition": "OCR",
+    "expected": "当前可领取",
+    "roi": [40, 60, 460, 260],
+    "action": "Click",
+    "post_delay": 900,
+    "next": [
+      "SP_EstateAssistDispatch"
+    ]
+  },
+  "SP_EstateAssistDispatch": {
+    "recognition": "OCR",
+    "expected": "一键协助",
+    "roi": [640, 420, 580, 260],
+    "action": "Click",
+    "post_delay": 900
+  },
+  "SP_ClaimDetectivePassFree": {
+    "recognition": "OCR",
+    "expected": "一键收取",
+    "roi": [780, 540, 460, 160],
+    "action": "Click",
+    "post_delay": 900
+  }
+}

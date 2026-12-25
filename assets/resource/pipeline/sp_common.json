@@ -1,0 +1,45 @@
+{
+  "SP_CheckStorySummary": {
+    "recognition": "OCR",
+    "expected": "剧情梗概",
+    "action": "DoNothing"
+  },
+  "SP_MonthlyCard_Claim": {
+    "recognition": "OCR",
+    "expected": "点击领取",
+    "roi": [380, 420, 520, 260],
+    "action": "Click",
+    "post_delay": 1200,
+    "next": [
+      "SP_MonthlyCard_Close",
+      "SP_ReturnWorld_Check"
+    ]
+  },
+  "SP_MonthlyCard_Close": {
+    "recognition": "OCR",
+    "expected": "点击空白",
+    "roi": [320, 500, 640, 200],
+    "action": "Click",
+    "target": [640, 660, 10, 10],
+    "post_delay": 800,
+    "next": [
+      "SP_ReturnWorld_Check"
+    ]
+  },
+  "SP_Popup_ConfirmClose": {
+    "recognition": "OCR",
+    "expected": "点击空白|关闭|返回",
+    "roi": [200, 60, 960, 620],
+    "action": "Click",
+    "post_delay": 600,
+    "next": [
+      "SP_ReturnWorld_Check"
+    ]
+  },
+  "SP_ReturnWorld_Check": {
+    "recognition": "OCR",
+    "expected": "功能轮盘|待办|漫游|Esc",
+    "roi": [0, 0, 1280, 720],
+    "action": "DoNothing"
+  }
+}

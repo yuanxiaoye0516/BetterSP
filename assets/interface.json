@@ -1,0 +1,64 @@
+{
+  "interface_version": 2,
+  "name": "BetterSP",
+  "label": "BetterSP · 白银之城双脑自动化引擎",
+  "version": "v0.6.0",
+  "controller": [
+    {
+      "name": "SilverPalace-Win32-Background",
+      "label": "白银之城 PC 客户端（后台窗口）",
+      "type": "Win32",
+      "win32": {
+        "window_regex": "^SilverPalace\\s*$",
+        "screencap": "FramePool",
+        "mouse": "PostMessage",
+        "keyboard": "PostMessage"
+      }
+    },
+    {
+      "name": "SilverPalace-Win32-Foreground",
+      "label": "白银之城 PC 客户端（前台抢占兜底）",
+      "type": "Win32",
+      "win32": {
+        "window_regex": "^SilverPalace\\s*$",
+        "screencap": "FramePool",
+        "mouse": "Seize",
+        "keyboard": "Seize"
+      }
+    }
+  ],
+  "resource": [
+    {
+      "name": "国服（简体中文）",
+      "path": [
+        "{PROJECT_DIR}/resource"
+      ]
+    }
+  ],
+  "task": [
+    {
+      "name": "脱困返回大世界",
+      "entry": "SP_ReturnWorld_Check"
+    },
+    {
+      "name": "小月卡与弹窗清理",
+      "entry": "SP_MonthlyCard_Claim"
+    },
+    {
+      "name": "城中漫游日常领奖",
+      "entry": "SP_OpenRoamF2"
+    },
+    {
+      "name": "城市地产收益与派遣",
+      "entry": "SP_ClaimEstateIncome"
+    },
+    {
+      "name": "侦探行令免费档领取",
+      "entry": "SP_ClaimDetectivePassFree"
+    },
+    {
+      "name": "历练清体力（实战锻炼）",
+      "entry": "SP_SwitchToTrainingTab"
+    }
+  ]
+}

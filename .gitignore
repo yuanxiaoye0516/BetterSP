@@ -1,0 +1,17 @@
+# Virtual environment & build artifacts
+.venv/
+build/
+dist/
+*.egg-info/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Runtime logs, screenshots, local account ledgers
+runtime/
+*.tmp.zip
+*.zip
+
+# Heavy binary ONNX model weights (auto-fetched or managed separately)
+assets/resource/model/ocr/*.onnx
+assets/resource/model/ocr/*.bin
